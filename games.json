@@ -2,6 +2,12 @@
   "version": 1,
   "games": [
     {
+      "id": "com.mobile.mmarise",
+      "name": "MMA Rise: Fighter Career Sim",
+      "tagline": "Train, fight your way up the rankings and become a world champion.",
+      "icon": "icons/mmarise.png"
+    },
+    {
       "id": "com.nivro.podcastsim",
       "name": "Podcast Sim",
       "tagline": "Build a podcast from nothing. Book guests, chase charts, and go full time.",
